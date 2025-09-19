@@ -1,0 +1,244 @@
+/* Reset and Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.about{
+    padding-bottom: 20px;
+}
+
+
+.main-head{
+    height: 12px;
+    background: #602386;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Header Styles */
+header {
+    background-color: #343a40;
+    color: #ffffff;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 12px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header nav a:hover,
+header nav a:focus {
+    background-color: #495057;
+    border-radius: 4px;
+    color: #00bcd4;
+}
+
+/* About Section */
+.about-section {
+    background-color: #dec9bb;
+    padding: 60px 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    height: 620px;
+}
+
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-img {
+    margin-top: 15px;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    border: 0px solid #757f81;
+    object-fit: cover;
+}
+
+.about-text {
+    flex: 1;
+    max-width: 700px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+}
+
+/* Projects Section */
+.projects-section {
+    background-color: #e9ecef;
+    padding: 60px 20px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.project-card h3 {
+    color: #00bcd4;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #555;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #00bcd4;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.project-card a:hover {
+    background-color: #007c91;
+}
+
+/* Experience Section */
+.experience-section {
+    background-color: #ffffff;
+    padding: 60px 20px;
+
+}
+
+.experience-item {
+    background-color: #f1f3f5;
+    border-left: 4px solid #00bcd4;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+.experience-item h4 {
+    margin-bottom: 8px;
+    color: #00bcd4;
+}
+
+.experience-item span {
+    display: block;
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.experience-item p {
+    color: #555;
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: #e9ecef;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #00bcd4;
+    outline: none;
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #00bcd4;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #007c91;
+}
+
+#form-msg {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Footer Styles */
+
+
+/* Responsive Styles */
+@media(max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
